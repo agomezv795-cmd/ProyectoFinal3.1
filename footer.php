@@ -43,7 +43,6 @@
     <script src="./js/actividades.js"></script>
     <script src="./js/validaciones.js"></script>
     <script src="./js/accordion.js"></script>
-    <!-- ELEMENTO NUEVO — NO ESTUDIADO EN EL CURSO: Cuenta regresiva -->
-    <script src="./js/cuenta-regresiva.js"></script>
+    
 </body>
 </html>

@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Orbitron:wght@400;500;700&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./css/estilos.css">
+    <link rel="stylesheet" href="./css/estilos.css?v=3">
 </head>
 <body>
     <header class="header">
@@ -37,4 +37,4 @@
         </div>
     </header>
 
-    <!-- ($paginaActual === 'index.php') ? 'activo' : '', permite resaltar el enlace -->
+    <!-- ($paginaActual === 'index.php') ? 'activo' : '', permite resaltar el enlace + css .menu a.activo-->

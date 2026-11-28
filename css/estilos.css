@@ -11,7 +11,7 @@
 }
 
 html {
-    scroll-behavior: smooth;
+    scroll-behavior: smooth; /*desplazamiento*/
 }
 
 body {
@@ -39,7 +39,7 @@ body {
     --fuente-subtitulos: 'Rajdhani', 'Inter', sans-serif;
     --fuente-cuerpo: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
 
-    /* Espaciado */
+    /* Espaciado, 1Rem 16px */
     --ancho-max: 1140px;
     --spacing-sm: 0.5rem;
     --spacing-md: 1rem;
@@ -62,15 +62,15 @@ body {
    header.php — Encabezado compartido
    ========================================= */
 .header {
-    display: flex;
+    display: flex; /*Distribución Horizontal de los elementos*/
     justify-content: space-between;
     align-items: center;
     padding: 0.5rem var(--spacing-md);
     background-color: var(--color-fondo-secundario);
     border-bottom: 1px solid var(--color-bordes);
-    position: sticky;
+    position: sticky; /*Permite mantener el encabezado fijo + top 0*/
     top: 0;
-    z-index: 100;
+    z-index: 100; /*Permite que se mantenga encima del resto del contenido*/
 }
 
 .logo {
@@ -81,7 +81,7 @@ body {
 .logo img {
     width: auto;
     height: 28px;
-    object-fit: contain;
+    object-fit: contain; /*Contenido se adapta al espacio completo, pero deja espacio*/
     display: block;
 }
 
@@ -94,7 +94,7 @@ body {
 .menu ul {
     display: flex;
     gap: 1.5rem;
-    list-style: none;
+    list-style: none; /*con none, eliminado viñetas ó números*/
     margin: 0;
     padding: 0;
     align-items: center;
@@ -108,7 +108,7 @@ body {
     transition: color 0.3s ease;
 }
 
-.menu a:hover {
+.menu a:hover { /*hover, pseudoclase activa con curso sobre el elemento*/
     color: var(--color-cian);
 }
 
@@ -140,7 +140,7 @@ body {
 
 /* Botón hamburguesa (móvil) */
 .hamburguesa {
-    display: none;
+    display: none; /*none, oculta el elemento*/
     flex-direction: column;
     gap: 5px;
     background: none;
@@ -150,7 +150,7 @@ body {
 }
 
 .hamburguesa span {
-    display: block;
+    display: block; /*block, alinea en columna*/
     width: 25px;
     height: 3px;
     background-color: var(--color-texto);
@@ -169,10 +169,10 @@ footer {
 }
 
 .footer-contenido {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: var(--spacing-lg);
-    margin-bottom: var(--spacing-md);
+    display: grid; /*Distribución en cuadricula*/
+    grid-template-columns: 1fr 1fr 1fr; /*indica cantidad de columnas*/
+    gap: var(--spacing-lg);  
+    margin-bottom: var(--spacing-md); 
 }
 
 .footer-marca {
@@ -187,9 +187,9 @@ footer {
     font-size: 1.3rem;
     font-weight: bold;
     color: var(--color-cian);
-    text-decoration: none;
+    text-decoration: none; /*Elimina subrayado*/
     text-transform: uppercase;
-    letter-spacing: 1px;
+    letter-spacing: 1px; /*Espacio entre caracteres*/
 }
 
 .footer-logo img {
@@ -234,12 +234,6 @@ footer {
     color: var(--color-cian);
 }
 
-.footer-info {
-    font-size: 0.85rem;
-    color: var(--color-texto-secundario);
-    line-height: 1.6;
-}
-
 .footer-derechos {
     border-top: 1px solid var(--color-bordes);
     padding-top: var(--spacing-md);
@@ -254,14 +248,14 @@ footer {
 .portada {
     padding: var(--spacing-xl) var(--spacing-md);
     text-align: center;
-    background: linear-gradient(135deg, var(--color-fondo) 0%, var(--color-fondo-secundario) 100%);
+    background: linear-gradient(135deg, var(--color-fondo) 0%, var(--color-fondo-secundario) 100%); /*Degradado de color*/
     color: var(--color-texto);
     border-bottom: 1px solid var(--color-bordes);
 }
 
 .portada h1 {
     font-family: var(--fuente-titulos);
-    font-size: clamp(2rem, 5vw, 3rem);
+    font-size: clamp(2rem, 5vw, 3rem); /*clamp, permite calcula el tamaño en base a un porcentaje, vw % del ancho de la ventana, ademas un mínimo y máximo*/
     margin-bottom: var(--spacing-md);
     color: var(--color-cian);
     text-transform: uppercase;
@@ -273,7 +267,7 @@ footer {
     font-size: clamp(1rem, 2vw, 1.25rem);
     color: var(--color-texto-secundario);
     max-width: 700px;
-    margin: 0 auto var(--spacing-lg);
+    margin: 0 auto var(--spacing-lg); /*Superior, laterales e inferior.*/
 }
 
 .portada .btn {
@@ -328,7 +322,7 @@ footer {
    ========================================= */
 .cards {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: wrap; /*Permite el efecto de acomodar un elemento sobre otro cuando no cabe en el espacio */
     gap: var(--spacing-md);
     justify-content: center;
 }
@@ -337,7 +331,7 @@ footer {
     background-color: var(--color-fondo-secundario);
     border: 1px solid var(--color-bordes);
     border-radius: var(--radius);
-    overflow: hidden;
+    overflow: hidden; /*Permite ocultar el contenido que sobresale de la tarjeta*/
     transition: all 0.3s ease;
     display: flex;
     flex-direction: column;
@@ -357,7 +351,7 @@ footer {
 
 .tarjeta-contenido {
     padding: var(--spacing-md);
-    flex: 1;
+    flex: 1; /*Permite que el contenido ocupe el espacio restante del contenedor*/
     display: flex;
     flex-direction: column;
 }
@@ -391,7 +385,7 @@ footer {
     transition: background 0.3s ease;
 }
 
-/* Contenedores placeholder temporales para imágenes no disponibles */
+/* Contenedores placeholder */
 .placeholder-imagen {
     display: flex;
     align-items: center;
@@ -404,12 +398,12 @@ footer {
     font-size: 1.2rem;
     text-align: center;
     padding: 2rem;
-    border: 2px dashed var(--color-bordes);
-    z-index: 1;
-    position: relative;
+    border: 2px dashed var(--color-bordes); /*dashed, líneas discontinuas*/
+    z-index: 1; /*Superposicion*/
+    position: relative; /*Permite mantener la imagen en su posición original, dentro del contenedor*/
 }
 
-/* Estilo del logo textual (hasta recibir imagen definitiva) */
+/* Estilo del logo textual, en caso de error de carga */
 .logo-icono {
     display: flex;
     align-items: center;
@@ -475,14 +469,14 @@ footer {
 .formulario-inscripcion input:focus,
 .formulario-inscripcion select:focus,
 .formulario-inscripcion textarea:focus {
-    outline: none;
+    outline: none; /*Elimina el contorno del borde, compatibilidad navegadores*/
     border-color: var(--color-cian);
 }
 
 .formulario .check-group,
 .formulario-inscripcion .check-group {
     display: flex;
-    align-items: flex-start;
+    align-items: flex-start; /*alineación tipo top, uso en display flex*/
     gap: 0.5rem;
     margin-bottom: var(--spacing-md);
 }
@@ -503,7 +497,7 @@ footer {
 }
 
 /* =========================================
-   Accordion (preguntas frecuentes)
+   Accordion
    ========================================= */
 .accordion {
     max-width: 700px;
@@ -535,7 +529,7 @@ footer {
     background-color: var(--color-fondo);
 }
 
-.accordion .titulo.activo {
+.accordion .item.activo .titulo {
     color: var(--color-cian);
 }
 
@@ -562,6 +556,12 @@ footer {
         display: flex;
     }
 
+    .header .contenedor {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
     .menu {
         position: absolute;
         top: 100%;
@@ -584,9 +584,11 @@ footer {
         flex-direction: column;
         gap: 0;
         width: 100%;
+        align-items: stretch;
     }
 
     .menu ul li {
+        width: 100%;
         border-bottom: 1px solid var(--color-bordes);
     }
 
@@ -605,8 +607,8 @@ footer {
 /* =========================================
    Carrusel principal — index.php
    ========================================= */
-.carrusel-principal {
-    position: relative;
+.carrusel-principal { /*contenedor visible*/
+    position: relative; /*Permite mantener la imagen en su posición original, dentro del contenedor*/
     max-width: var(--ancho-max);
     margin: 0 auto;
     overflow: hidden;
@@ -615,27 +617,27 @@ footer {
     background-color: var(--color-fondo-secundario);
 }
 
-.carrusel-track {
+.carrusel-track { /*transporta las diapositivas*/
     display: flex;
-    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1); /*cubic-bezier permite personalizar la aceleración y desaceleración del carrusel*/
     height: 400px;
 }
 
-.carrusel-slide {
+.carrusel-slide { /*cada diapositiva*/
     min-width: 100%;
-    position: relative;
+    position: relative; /*Permite colocar en una posición específica en su espacio original*/
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
-.carrusel-imagen {
+.carrusel-imagen { /*Contenedor de fondo*/
     width: 100%;
     height: 100%;
-    position: absolute;
+    position: absolute; /*Permite colocar en una posición específica respecto a su contenedor de referencia*/
     top: 0;
     left: 0;
-    z-index: 1;
+    z-index: 1; /*Superposicion*/
     background-color: var(--color-fondo-secundario);
     display: flex;
     align-items: center;
@@ -654,7 +656,7 @@ footer {
 }
 
 .carrusel-contenido {
-    position: relative;
+    position: relative; 
     z-index: 3;
     padding: var(--spacing-xl);
     text-align: center;
@@ -685,7 +687,7 @@ footer {
 .carrusel-btn {
     position: absolute;
     top: 50%;
-    transform: translateY(-50%);
+    transform: translateY(-50%); /*50% de su propia altura*/
     background-color: rgba(8, 11, 20, 0.6);
     color: var(--color-cian);
     border: 1px solid var(--color-cian);
@@ -702,7 +704,7 @@ footer {
 }
 
 .carrusel-btn.prev {
-    left: 1rem;
+    left: 1rem; /* distancia desde el borde del contenedor*/
 }
 
 .carrusel-btn.next {
@@ -737,14 +739,14 @@ footer {
     box-shadow: 0 0 8px var(--color-cian);
 }
 
-/* Tarjetas uniformes — misma altura en todas las secciones */
+/* Tarjetas uniformes */
 .tarjeta {
     display: flex;
     flex-direction: column;
     height: 100%;
 }
 
-/* Contenedor de imagen de tarjetas — altura uniforme */
+/* Contenedor de imagen de tarjetas */
 .tarjeta-imagen {
     width: 100%;
     height: 200px;
@@ -766,7 +768,7 @@ footer {
     display: block;
 }
 
-/* Logos de patrocinadores — object-fit: contain para no recortar símbolos ni nombres */
+/* Logos de patrocinadores */
 .tarjeta-imagen img[src*="patrocinadores"] {
     object-fit: contain;
     position: relative;
@@ -810,7 +812,7 @@ footer {
     margin-bottom: var(--spacing-md);
 }
 
-.tarjeta .btn {
+.tarjeta .btn { /*Uso en JS*/
     font-family: var(--fuente-subtitulos);
     font-size: 0.85rem;
     margin-top: auto;
@@ -838,12 +840,12 @@ footer {
     font-size: 1.2rem;
     text-align: center;
     padding: 2rem;
-    border: 2px dashed var(--color-bordes);
+    border: 2px dashed var(--color-bordes); /*dashed, líneas discontinuas*/
     z-index: 1;
     position: relative;
 }
 
-/* Estilo del logo textual (hasta recibir imagen definitiva) */
+/* Estilo del logo textual, error de carga */
 .logo-icono {
     display: flex;
     align-items: center;
@@ -869,10 +871,8 @@ footer {
 }
 
 .info-item {
-    flex: 0 0 24%;
-    width: 24%;
+    flex: 0 0 24%; /*flexbox abreviado, -grow:crece, shrink:reduce, basis:tamaño, en base a contenedor*/
     max-width: 24%;
-    flex-shrink: 0;
     padding: var(--spacing-sm);
     background-color: var(--color-fondo-secundario);
     border: 1px solid var(--color-bordes);
@@ -882,7 +882,6 @@ footer {
     align-items: center;
     justify-content: center;
     height: 160px;
-    box-sizing: border-box;
 }
 
 .info-icono {
@@ -908,7 +907,7 @@ footer {
     text-align: center;
 }
 
-/* ELEMENTO NUEVO — NO ESTUDIADO EN EL CURSO: Estilos de cuenta regresiva */
+/* Cuenta regresiva */
 .cuenta-regresiva {
     text-align: center;
     margin-top: var(--spacing-lg);
@@ -1047,9 +1046,7 @@ footer {
     }
 }
 
-/* =========================================
-   Preferencias de movimiento reducido
-   ========================================= */
+/* Mejora la accesibilidad, reduce animaciones y transiciones*/
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
@@ -1060,7 +1057,7 @@ footer {
         scroll-behavior: auto !important;
     }
 }
-
+/*!important, da prioridad con respecto a las demás propiedades css*/
 .oculto {
     display: none !important;
 }

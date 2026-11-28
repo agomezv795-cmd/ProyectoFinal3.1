@@ -229,4 +229,5 @@
             </div>
         </section>
     </main>
+    <script src="./js/cuenta-regresiva.js"></script>
 <?php include "footer.php"; ?>
